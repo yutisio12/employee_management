@@ -21,7 +21,7 @@ export class PaginationQueryDto {
   @ApiProperty({ description: 'Sort&Order', default: 'createdAt,DESC' })
   @IsOptional()
   @IsString()
-  sort?: string = 'createdAt,DESC';
+  sort?: string = 'createdAt,ASC';
 
   @ApiProperty({ description: 'Search', default: '', required: false })
   @IsOptional()
