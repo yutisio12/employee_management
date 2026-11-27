@@ -43,7 +43,7 @@ export class EmployeeController {
     if(checkEmail){
       return {
         statusCode: HttpStatus.CONFLICT,
-        message: 'Credential already exist, please use another'
+        message: 'Credential already exist, please try another'
       }
     }
     return this.employeeService.create(createEmployeeDto);
