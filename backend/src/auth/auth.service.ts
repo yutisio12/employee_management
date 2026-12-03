@@ -97,7 +97,7 @@ export class AuthService {
   async updateUserByUser(id: string, formData: Partial<User>){
     const user  = await this.userRepository.findOne({ where: { id } })
     if(!user){
-      throw new UnauthorizedException('User not found')
+      throw new UnauthorizedException('User not found in the system')
     }
     Object.assign(user, formData);
     await this.userRepository.save(user)
