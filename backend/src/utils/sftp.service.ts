@@ -33,7 +33,7 @@ export class SftpService {
       stream.push(null);
 
       await sftp.put(stream, fullPath);
-      this.logger.log(`File uploaded successfully to ${fullPath}`);
+      this.logger.log(`File uploaded successfully`);
       return fullPath;
 
     } catch (error) {
